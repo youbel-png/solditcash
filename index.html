@@ -1,0 +1,1404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Veteran Home Team — Stop Leaving Money on the Table | Youbel Montesino</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --black: #000000;
+      --dark: #0A0A0A;
+      --dark-2: #111111;
+      --dark-3: #1A1A1A;
+      --dark-4: #222222;
+      --white: #FFFFFF;
+      --off-white: #F5F5F5;
+      --yellow: #F7C948;
+      --yellow-dark: #D4A72C;
+      --red: #EF4444;
+      --red-bg: #1C0A0A;
+      --green: #22C55E;
+      --green-bg: #0A1C0F;
+      --gray: #888888;
+      --gray-light: #AAAAAA;
+      --gray-dark: #444444;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', -apple-system, sans-serif;
+      color: var(--white);
+      line-height: 1.6;
+      background: var(--black);
+    }
+
+    /* UTILITY */
+    .highlight { color: var(--yellow); }
+    .strikethrough { text-decoration: line-through; color: var(--red); opacity: 0.7; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 2rem; }
+
+    /* NAV */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      background: rgba(0, 0, 0, 0.9);
+      backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--dark-3);
+      padding: 1rem 2rem;
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    .nav-brand {
+      color: var(--yellow);
+      font-weight: 900;
+      font-size: 0.85rem;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+    .nav-cta {
+      background: var(--yellow);
+      color: var(--black);
+      padding: 0.6rem 1.5rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 0.8rem;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      transition: all 0.2s;
+    }
+    .nav-cta:hover { background: var(--yellow-dark); }
+
+    /* HERO */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      padding: 6rem 0;
+    }
+    .hero-bg {
+      position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+      background: url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1600&q=80') center/cover no-repeat;
+      filter: brightness(0.15);
+    }
+    .hero-content {
+      position: relative; z-index: 2;
+      max-width: 800px;
+      padding: 0 2rem;
+    }
+    .hero-eyebrow {
+      display: inline-block;
+      background: rgba(247, 201, 72, 0.1);
+      border: 1px solid rgba(247, 201, 72, 0.3);
+      color: var(--yellow);
+      padding: 0.5rem 1.2rem;
+      border-radius: 4px;
+      font-size: 0.75rem;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 2rem;
+    }
+    .hero h1 {
+      font-size: clamp(2.5rem, 6vw, 4.5rem);
+      font-weight: 900;
+      line-height: 1.05;
+      margin-bottom: 2rem;
+      letter-spacing: -1px;
+    }
+    .hero-sub {
+      font-size: 1.25rem;
+      color: var(--gray-light);
+      max-width: 600px;
+      margin-bottom: 3rem;
+      line-height: 1.7;
+    }
+    .hero-sub strong { color: var(--white); }
+    .btn-primary {
+      display: inline-block;
+      background: var(--yellow);
+      color: var(--black);
+      padding: 1.2rem 3rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 900;
+      font-size: 1rem;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      transition: all 0.2s;
+      box-shadow: 0 0 40px rgba(247, 201, 72, 0.2);
+    }
+    .btn-primary:hover {
+      background: var(--yellow-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 0 60px rgba(247, 201, 72, 0.3);
+    }
+    .btn-sub {
+      display: block;
+      margin-top: 0.75rem;
+      font-size: 0.75rem;
+      color: var(--gray);
+      letter-spacing: 0.5px;
+    }
+
+    /* SOCIAL PROOF BAR */
+    .proof-bar {
+      background: var(--dark-2);
+      border-top: 1px solid var(--dark-3);
+      border-bottom: 1px solid var(--dark-3);
+      padding: 2.5rem 0;
+    }
+    .proof-grid {
+      display: flex;
+      justify-content: center;
+      gap: 4rem;
+      flex-wrap: wrap;
+    }
+    .proof-item { text-align: center; }
+    .proof-number {
+      font-size: 2.5rem;
+      font-weight: 900;
+      color: var(--yellow);
+      line-height: 1;
+    }
+    .proof-label {
+      font-size: 0.7rem;
+      color: var(--gray);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-top: 0.5rem;
+    }
+
+    /* PATTERN INTERRUPT */
+    .interrupt {
+      background: var(--dark);
+      padding: 5rem 0;
+      text-align: center;
+    }
+    .interrupt-text {
+      font-size: clamp(1.5rem, 3.5vw, 2.5rem);
+      font-weight: 900;
+      max-width: 800px;
+      margin: 0 auto;
+      line-height: 1.3;
+    }
+
+    /* THE PROBLEM */
+    .problem {
+      padding: 6rem 0;
+      background: var(--dark-2);
+    }
+    .problem-header {
+      text-align: center;
+      margin-bottom: 4rem;
+    }
+    .section-tag {
+      color: var(--yellow);
+      font-size: 0.7rem;
+      font-weight: 800;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 1.5rem;
+      display: block;
+    }
+    .section-h2 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 900;
+      line-height: 1.1;
+      letter-spacing: -0.5px;
+    }
+    .problem-img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 12px;
+      margin-bottom: 3rem;
+      filter: brightness(0.8);
+    }
+
+    /* COMPARISON */
+    .comparison {
+      padding: 6rem 0;
+      background: var(--black);
+    }
+    .comp-grid {
+      display: grid;
+      grid-template-columns: 1fr 60px 1fr;
+      gap: 0;
+      margin-top: 3rem;
+      align-items: stretch;
+    }
+    .comp-card {
+      padding: 3rem;
+      border-radius: 16px;
+    }
+    .comp-card.bad {
+      background: var(--red-bg);
+      border: 1px solid rgba(239, 68, 68, 0.2);
+    }
+    .comp-card.good {
+      background: var(--green-bg);
+      border: 2px solid rgba(34, 197, 94, 0.3);
+      box-shadow: 0 0 60px rgba(34, 197, 94, 0.05);
+    }
+    .comp-vs {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 1.2rem;
+      color: var(--gray-dark);
+    }
+    .comp-card .comp-tag {
+      font-size: 0.65rem;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 1rem;
+    }
+    .comp-card.bad .comp-tag { color: var(--red); }
+    .comp-card.good .comp-tag { color: var(--green); }
+    .comp-card h3 {
+      font-size: 1.4rem;
+      font-weight: 900;
+      margin-bottom: 0.5rem;
+    }
+    .comp-price {
+      font-size: 2.5rem;
+      font-weight: 900;
+      margin: 1.5rem 0;
+    }
+    .comp-card.bad .comp-price { color: var(--red); }
+    .comp-card.good .comp-price { color: var(--green); }
+    .comp-note {
+      font-size: 0.85rem;
+      color: var(--gray);
+      margin-bottom: 2rem;
+    }
+    .comp-list { list-style: none; }
+    .comp-list li {
+      padding: 0.75rem 0;
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+      font-size: 0.95rem;
+      display: flex;
+      gap: 0.75rem;
+      align-items: flex-start;
+      color: var(--gray-light);
+    }
+    .comp-list li:last-child { border-bottom: none; }
+    .icon-x { color: var(--red); font-weight: 900; }
+    .icon-check { color: var(--green); font-weight: 900; }
+
+    /* DIFFERENCE CALLOUT */
+    .diff-callout {
+      background: linear-gradient(135deg, rgba(247, 201, 72, 0.08), rgba(247, 201, 72, 0.02));
+      border: 1px solid rgba(247, 201, 72, 0.15);
+      border-radius: 12px;
+      padding: 3rem;
+      text-align: center;
+      margin-top: 3rem;
+    }
+    .diff-callout .big-number {
+      font-size: clamp(3rem, 6vw, 5rem);
+      font-weight: 900;
+      color: var(--yellow);
+      line-height: 1;
+    }
+    .diff-callout p {
+      font-size: 1.1rem;
+      color: var(--gray-light);
+      margin-top: 0.75rem;
+    }
+
+    /* HOW IT WORKS */
+    .how {
+      padding: 6rem 0;
+      background: var(--dark-2);
+    }
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+      margin-top: 3rem;
+    }
+    .step-card {
+      background: var(--dark-3);
+      border: 1px solid var(--dark-4);
+      border-radius: 12px;
+      padding: 2.5rem;
+      transition: all 0.3s;
+    }
+    .step-card:hover {
+      border-color: var(--yellow);
+      transform: translateY(-4px);
+    }
+    .step-num {
+      font-size: 3rem;
+      font-weight: 900;
+      color: var(--yellow);
+      line-height: 1;
+      margin-bottom: 1.5rem;
+      opacity: 0.5;
+    }
+    .step-card h4 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      margin-bottom: 0.75rem;
+    }
+    .step-card p {
+      font-size: 0.9rem;
+      color: var(--gray-light);
+      line-height: 1.6;
+    }
+    .step-card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 1.5rem;
+      filter: brightness(0.85);
+    }
+
+    /* ABOUT / TRUST */
+    .trust {
+      padding: 6rem 0;
+      background: var(--black);
+    }
+    .trust-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+    .trust-img-wrapper {
+      position: relative;
+    }
+    .trust-img {
+      width: 100%;
+      height: 500px;
+      object-fit: cover;
+      border-radius: 16px;
+      filter: brightness(0.9);
+    }
+    .trust-badge {
+      position: absolute;
+      bottom: -1rem;
+      right: -1rem;
+      background: var(--yellow);
+      color: var(--black);
+      padding: 1rem 1.5rem;
+      border-radius: 10px;
+      font-weight: 900;
+      font-size: 0.8rem;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+    .trust-text h2 {
+      font-size: clamp(1.8rem, 3vw, 2.5rem);
+      font-weight: 900;
+      margin-bottom: 1.5rem;
+      line-height: 1.15;
+    }
+    .trust-text p {
+      color: var(--gray-light);
+      margin-bottom: 1.25rem;
+      line-height: 1.7;
+      font-size: 1rem;
+    }
+    .trust-text p strong { color: var(--white); }
+    .cred-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+    .cred {
+      background: var(--dark-2);
+      border: 1px solid var(--dark-3);
+      padding: 1.25rem;
+      border-radius: 10px;
+    }
+    .cred strong {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 800;
+      color: var(--yellow);
+      margin-bottom: 0.2rem;
+    }
+    .cred span {
+      font-size: 0.8rem;
+      color: var(--gray);
+    }
+
+    /* REVIEWS */
+    .reviews {
+      padding: 6rem 0;
+      background: var(--dark-2);
+    }
+    .reviews-header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+    .review-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+    .review-card {
+      background: var(--dark-3);
+      border: 1px solid var(--dark-4);
+      padding: 2rem;
+      border-radius: 12px;
+    }
+    .review-stars {
+      color: var(--yellow);
+      font-size: 1.2rem;
+      letter-spacing: 2px;
+      margin-bottom: 1.25rem;
+    }
+    .review-card p {
+      font-size: 0.95rem;
+      color: var(--gray-light);
+      line-height: 1.7;
+      margin-bottom: 1.25rem;
+      font-style: italic;
+    }
+    .review-author {
+      font-weight: 700;
+      font-size: 0.85rem;
+      color: var(--white);
+    }
+    .review-source {
+      font-size: 0.75rem;
+      color: var(--gray-dark);
+      margin-top: 0.2rem;
+    }
+
+    /* SECOND PATTERN INTERRUPT */
+    .interrupt-2 {
+      background: var(--yellow);
+      color: var(--black);
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+    .interrupt-2 h2 {
+      font-size: clamp(1.8rem, 4vw, 3rem);
+      font-weight: 900;
+      max-width: 700px;
+      margin: 0 auto 1.5rem;
+      line-height: 1.15;
+    }
+    .interrupt-2 p {
+      font-size: 1.1rem;
+      max-width: 550px;
+      margin: 0 auto 2rem;
+      opacity: 0.8;
+    }
+    .btn-dark {
+      display: inline-block;
+      background: var(--black);
+      color: var(--yellow);
+      padding: 1.1rem 2.5rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 900;
+      font-size: 0.9rem;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      transition: all 0.2s;
+    }
+    .btn-dark:hover { opacity: 0.85; transform: translateY(-2px); }
+
+    /* FORM */
+    .form-section {
+      padding: 6rem 0;
+      background: var(--dark);
+      position: relative;
+    }
+    .form-section::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+      background: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1600&q=80') center/cover no-repeat;
+      filter: brightness(0.08);
+    }
+    .form-layout {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+    .form-text .section-tag { margin-bottom: 1rem; }
+    .form-text h2 {
+      font-size: clamp(2rem, 3.5vw, 2.8rem);
+      font-weight: 900;
+      line-height: 1.1;
+      margin-bottom: 1.5rem;
+    }
+    .form-text p {
+      color: var(--gray-light);
+      font-size: 1.05rem;
+      line-height: 1.7;
+      margin-bottom: 1rem;
+    }
+    .form-text .guarantee {
+      background: var(--dark-3);
+      border: 1px solid var(--dark-4);
+      border-radius: 10px;
+      padding: 1.5rem;
+      margin-top: 2rem;
+    }
+    .form-text .guarantee strong {
+      color: var(--yellow);
+      display: block;
+      margin-bottom: 0.5rem;
+      font-size: 0.9rem;
+    }
+    .form-text .guarantee p {
+      font-size: 0.9rem;
+      color: var(--gray);
+      margin: 0;
+    }
+    .form-card {
+      background: var(--white);
+      border-radius: 16px;
+      padding: 3rem;
+      box-shadow: 0 25px 80px rgba(0,0,0,0.5);
+    }
+    .form-card h3 {
+      color: var(--black);
+      font-size: 1.4rem;
+      font-weight: 900;
+      margin-bottom: 0.25rem;
+    }
+    .form-card .form-sub {
+      color: var(--gray);
+      font-size: 0.85rem;
+      margin-bottom: 2rem;
+    }
+    .form-group {
+      margin-bottom: 1.25rem;
+    }
+    .form-group label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--black);
+      margin-bottom: 0.4rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .form-group input {
+      width: 100%;
+      padding: 0.9rem 1rem;
+      border: 2px solid #E5E5E5;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-family: inherit;
+      transition: border-color 0.2s;
+      outline: none;
+      color: var(--black);
+      background: var(--white);
+    }
+    .form-group input:focus { border-color: var(--yellow); }
+    .form-group input::placeholder { color: #BBBBBB; }
+    .form-submit {
+      width: 100%;
+      background: var(--black);
+      color: var(--yellow);
+      border: none;
+      padding: 1.1rem;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 900;
+      font-family: inherit;
+      cursor: pointer;
+      transition: all 0.2s;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-top: 0.5rem;
+    }
+    .form-submit:hover { background: var(--dark-2); }
+    .form-note {
+      font-size: 0.7rem;
+      color: #999;
+      margin-top: 1rem;
+      text-align: center;
+    }
+    #thankYou { display: none; text-align: center; padding: 3rem 0; }
+    #thankYou .ty-icon { font-size: 3rem; margin-bottom: 1rem; }
+    #thankYou h3 { color: var(--black); font-size: 1.5rem; font-weight: 900; margin-bottom: 0.5rem; }
+    #thankYou p { color: var(--gray); font-size: 1rem; }
+
+    /* FOOTER */
+    footer {
+      background: var(--black);
+      border-top: 1px solid var(--dark-3);
+      color: var(--gray-dark);
+      padding: 3rem 2rem;
+      text-align: center;
+      font-size: 0.8rem;
+    }
+    footer .footer-brand {
+      color: var(--yellow);
+      font-weight: 900;
+      font-size: 0.75rem;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 0.75rem;
+    }
+    footer a { color: var(--yellow); text-decoration: none; }
+
+    /* RESULTS BANNER */
+    .results-banner {
+      padding: 6rem 0;
+      background: var(--black);
+      border-top: 1px solid var(--dark-3);
+      border-bottom: 1px solid var(--dark-3);
+    }
+    .results-grid {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 0;
+    }
+    .result-item {
+      flex: 1;
+      text-align: center;
+      padding: 2rem;
+    }
+    .result-divider {
+      width: 1px;
+      height: 80px;
+      background: var(--dark-4);
+    }
+    .result-number {
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      font-weight: 900;
+      color: var(--yellow);
+      line-height: 1;
+      margin-bottom: 0.75rem;
+    }
+    .result-label {
+      font-size: 0.8rem;
+      color: var(--gray);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      line-height: 1.5;
+    }
+
+    /* SCROLL ANIMATIONS */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* MOBILE HAMBURGER */
+    .hamburger {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 0.5rem;
+      z-index: 200;
+    }
+    .hamburger span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: var(--white);
+      margin: 5px 0;
+      transition: all 0.3s;
+      border-radius: 2px;
+    }
+    .hamburger.active span:nth-child(1) {
+      transform: rotate(45deg) translate(5px, 5px);
+    }
+    .hamburger.active span:nth-child(2) { opacity: 0; }
+    .hamburger.active span:nth-child(3) {
+      transform: rotate(-45deg) translate(5px, -5px);
+    }
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0, 0, 0, 0.97);
+      z-index: 150;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 2rem;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a {
+      color: var(--white);
+      text-decoration: none;
+      font-size: 1.5rem;
+      font-weight: 800;
+      transition: color 0.2s;
+    }
+    .mobile-menu a:hover { color: var(--yellow); }
+    .mobile-menu .mobile-cta {
+      background: var(--yellow);
+      color: var(--black);
+      padding: 1rem 2.5rem;
+      border-radius: 6px;
+      font-weight: 900;
+      font-size: 1rem;
+      text-transform: uppercase;
+      margin-top: 1rem;
+    }
+
+    /* IMPROVED HOVER EFFECTS */
+    .comp-card { transition: transform 0.3s, box-shadow 0.3s; }
+    .comp-card:hover { transform: translateY(-4px); }
+    .comp-card.good:hover { box-shadow: 0 0 80px rgba(34, 197, 94, 0.1); }
+    .review-card { transition: transform 0.3s, border-color 0.3s; }
+    .review-card:hover { transform: translateY(-4px); border-color: var(--yellow); }
+
+    /* STICKY BOTTOM BAR */
+    .sticky-bar {
+      position: fixed;
+      bottom: 0; left: 0; right: 0;
+      z-index: 90;
+      background: rgba(0, 0, 0, 0.95);
+      backdrop-filter: blur(20px);
+      border-top: 1px solid var(--dark-3);
+      padding: 0.85rem 2rem;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 1.5rem;
+      transform: translateY(100%);
+      transition: transform 0.4s ease;
+    }
+    .sticky-bar.show { transform: translateY(0); }
+    .sticky-bar p {
+      color: var(--gray-light);
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    .sticky-bar p strong { color: var(--yellow); }
+    .sticky-btn {
+      background: var(--yellow);
+      color: var(--black);
+      border: none;
+      padding: 0.7rem 1.8rem;
+      border-radius: 6px;
+      font-weight: 900;
+      font-size: 0.8rem;
+      font-family: inherit;
+      cursor: pointer;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      transition: all 0.2s;
+      white-space: nowrap;
+    }
+    .sticky-btn:hover { background: var(--yellow-dark); }
+
+    /* MODAL */
+    .modal-overlay {
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0, 0, 0, 0.85);
+      backdrop-filter: blur(10px);
+      z-index: 200;
+      display: none;
+      justify-content: center;
+      align-items: center;
+      padding: 2rem;
+    }
+    .modal-overlay.open { display: flex; }
+    .modal {
+      background: var(--white);
+      border-radius: 16px;
+      padding: 2.5rem;
+      max-width: 480px;
+      width: 100%;
+      position: relative;
+      box-shadow: 0 25px 80px rgba(0,0,0,0.5);
+      animation: modalIn 0.3s ease;
+    }
+    @keyframes modalIn {
+      from { opacity: 0; transform: scale(0.95) translateY(20px); }
+      to { opacity: 1; transform: scale(1) translateY(0); }
+    }
+    .modal-close {
+      position: absolute;
+      top: 1rem; right: 1rem;
+      background: none;
+      border: none;
+      font-size: 1.5rem;
+      color: var(--gray);
+      cursor: pointer;
+      width: 36px; height: 36px;
+      display: flex; align-items: center; justify-content: center;
+      border-radius: 50%;
+      transition: all 0.2s;
+    }
+    .modal-close:hover { background: #f0f0f0; color: var(--black); }
+    .modal h3 {
+      color: var(--black);
+      font-size: 1.4rem;
+      font-weight: 900;
+      margin-bottom: 0.25rem;
+    }
+    .modal .modal-sub {
+      color: var(--gray);
+      font-size: 0.85rem;
+      margin-bottom: 1.75rem;
+    }
+    .modal .form-group { margin-bottom: 1.1rem; }
+    .modal .form-group label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--black);
+      margin-bottom: 0.35rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .modal .form-group input {
+      width: 100%;
+      padding: 0.85rem 1rem;
+      border: 2px solid #E5E5E5;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-family: inherit;
+      transition: border-color 0.2s;
+      outline: none;
+      color: var(--black);
+      background: var(--white);
+    }
+    .modal .form-group input:focus { border-color: var(--yellow); }
+    .modal .form-group input::placeholder { color: #BBBBBB; }
+    .modal-submit {
+      width: 100%;
+      background: var(--black);
+      color: var(--yellow);
+      border: none;
+      padding: 1rem;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 900;
+      font-family: inherit;
+      cursor: pointer;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-top: 0.5rem;
+      transition: all 0.2s;
+    }
+    .modal-submit:hover { background: var(--dark-2); }
+    .modal .form-note {
+      font-size: 0.7rem;
+      color: #999;
+      margin-top: 0.75rem;
+      text-align: center;
+    }
+    .modal #modalThankYou { display: none; text-align: center; padding: 2rem 0; }
+    .modal #modalThankYou .ty-icon { font-size: 3rem; margin-bottom: 1rem; }
+    .modal #modalThankYou h3 { color: var(--black); font-size: 1.5rem; margin-bottom: 0.5rem; }
+    .modal #modalThankYou p { color: var(--gray); font-size: 1rem; }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      .hamburger { display: block; }
+      .hero-content { padding: 5rem 1.5rem 3rem; }
+      .proof-grid { gap: 2rem; }
+      .comp-grid { grid-template-columns: 1fr; }
+      .comp-vs { padding: 1rem 0; }
+      .steps { grid-template-columns: 1fr; }
+      .trust-layout { grid-template-columns: 1fr; }
+      .trust-img { height: 300px; }
+      .review-grid { grid-template-columns: 1fr; }
+      .form-layout { grid-template-columns: 1fr; }
+      .cred-grid { grid-template-columns: 1fr; }
+      .results-grid { flex-direction: column; }
+      .result-divider { width: 60px; height: 1px; margin: 0 auto; }
+      .sticky-bar p { display: none; }
+      .sticky-bar { justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-brand">Veteran Home Team</div>
+    <a href="#contact" class="nav-cta">Get Free Analysis</a>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#compare" onclick="toggleMenu()">Cash Offer vs. Us</a>
+    <a href="#how" onclick="toggleMenu()">How It Works</a>
+    <a href="#about" onclick="toggleMenu()">About</a>
+    <a href="#contact" class="mobile-cta" onclick="toggleMenu()">Get Free Analysis</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <div class="hero-eyebrow">USMC Veteran &middot; 20+ Years &middot; Top 1% Nationwide</div>
+      <h1>Cash offer companies want to pay you <span class="strikethrough">$280K</span> for your <span class="highlight">$400K home.</span></h1>
+      <p class="hero-sub">They're betting you won't do the math. <strong>We'll do it for you — free.</strong> See exactly how much more you could net by selling strategically, on your timeline, with zero pressure.</p>
+      <a href="#contact" class="btn-primary">Show Me The Numbers</a>
+      <span class="btn-sub">Free analysis. No obligation. Takes 30 seconds.</span>
+    </div>
+  </section>
+
+  <!-- SOCIAL PROOF BAR -->
+  <div class="proof-bar">
+    <div class="proof-grid">
+      <div class="proof-item">
+        <div class="proof-number">20+</div>
+        <div class="proof-label">Years in Florida Real Estate</div>
+      </div>
+      <div class="proof-item">
+        <div class="proof-number">5.0</div>
+        <div class="proof-label">Star Rating on Zillow</div>
+      </div>
+      <div class="proof-item">
+        <div class="proof-number">Top 1%</div>
+        <div class="proof-label">Realtors Nationwide</div>
+      </div>
+      <div class="proof-item">
+        <div class="proof-number">3</div>
+        <div class="proof-label">Licenses (Broker, Title, Mortgage)</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PATTERN INTERRUPT -->
+  <section class="interrupt">
+    <div class="container">
+      <p class="interrupt-text">"I just want a cash offer."<br><span class="highlight">Cool. But do you want $80,000 LESS than your home is worth?</span></p>
+    </div>
+  </section>
+
+  <!-- THE PROBLEM -->
+  <section class="problem">
+    <div class="container">
+      <div class="problem-header">
+        <span class="section-tag">Here's What Nobody Tells You</span>
+        <h2 class="section-h2">How Cash Offer Companies<br>Actually Make Money</h2>
+      </div>
+      <img src="https://images.unsplash.com/photo-1560520031-3a4dc4e9de0c?w=1200&q=80" alt="House for sale" class="problem-img">
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem;">
+        <div>
+          <h3 style="font-size: 1.3rem; font-weight: 900; margin-bottom: 1rem;">The Cash Offer Playbook</h3>
+          <p style="color: var(--gray-light); line-height: 1.8; font-size: 0.95rem;">
+            They offer you <strong style="color: var(--red);">70-80% of your home's value</strong>. They close fast. They make it feel easy. Then they turn around and sell your house at full market price — pocketing the $60K-$120K difference.
+          </p>
+          <p style="color: var(--gray-light); line-height: 1.8; margin-top: 1rem; font-size: 0.95rem;">
+            That's their business model. <strong style="color: var(--white);">Your urgency is their profit margin.</strong>
+          </p>
+        </div>
+        <div>
+          <h3 style="font-size: 1.3rem; font-weight: 900; margin-bottom: 1rem;">What They Don't Want You to Know</h3>
+          <p style="color: var(--gray-light); line-height: 1.8; font-size: 0.95rem;">
+            You can sell just as fast — <strong style="color: var(--white);">in as little as 14 days</strong> — without giving away tens of thousands of dollars. The speed you want? We can match it. The money you'd lose? <strong style="color: var(--green);">You keep it.</strong>
+          </p>
+          <p style="color: var(--gray-light); line-height: 1.8; margin-top: 1rem; font-size: 0.95rem;">
+            All you need is someone who'll show you the numbers side by side. That's exactly what we do.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPARISON -->
+  <section class="comparison" id="compare">
+    <div class="container">
+      <div style="text-align: center; margin-bottom: 1rem;">
+        <span class="section-tag">The Math Doesn't Lie</span>
+        <h2 class="section-h2">On a $400,000 Home</h2>
+      </div>
+
+      <div class="comp-grid">
+        <div class="comp-card bad">
+          <div class="comp-tag">What They Offer You</div>
+          <h3>Typical Cash Offer</h3>
+          <div class="comp-price">$280K – $320K</div>
+          <div class="comp-note">70-80% of what your home is actually worth</div>
+          <ul class="comp-list">
+            <li><span class="icon-x">&#10005;</span> You leave $80K–$120K on the table</li>
+            <li><span class="icon-x">&#10005;</span> The investor keeps the difference</li>
+            <li><span class="icon-x">&#10005;</span> Hidden fees & repair deductions at closing</li>
+            <li><span class="icon-x">&#10005;</span> No negotiation once you sign</li>
+            <li><span class="icon-check">&#10003;</span> Fast closing (but at what cost?)</li>
+          </ul>
+        </div>
+
+        <div class="comp-vs">VS</div>
+
+        <div class="comp-card good">
+          <div class="comp-tag">What We Get You</div>
+          <h3>Veteran Home Team Strategy</h3>
+          <div class="comp-price">$380K – $410K</div>
+          <div class="comp-note">95-102% of market value, on YOUR timeline</div>
+          <ul class="comp-list">
+            <li><span class="icon-check">&#10003;</span> Full market exposure = competitive offers</li>
+            <li><span class="icon-check">&#10003;</span> Strategy built around YOUR schedule</li>
+            <li><span class="icon-check">&#10003;</span> Can close in as fast as 14 days</li>
+            <li><span class="icon-check">&#10003;</span> In-house title agent = smoother, cheaper closing</li>
+            <li><span class="icon-check">&#10003;</span> You keep $60K–$90K MORE in your pocket</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="diff-callout">
+        <div class="big-number">$60K – $90K</div>
+        <p>That's the difference. Same house. Same timeline. <strong style="color: var(--white);">Different strategy.</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how" id="how">
+    <div class="container">
+      <div style="text-align: center; margin-bottom: 1rem;">
+        <span class="section-tag">Dead Simple</span>
+        <h2 class="section-h2">Here's How It Works</h2>
+      </div>
+      <div class="steps">
+        <div class="step-card">
+          <img src="https://images.unsplash.com/photo-1434082033009-b81d41d32e1c?w=600&q=80" alt="Fill out form">
+          <div class="step-num">01</div>
+          <h4>Drop Your Address Below</h4>
+          <p>Takes 30 seconds. Name, number, property address. That's it.</p>
+        </div>
+        <div class="step-card">
+          <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?w=600&q=80" alt="Analysis">
+          <div class="step-num">02</div>
+          <h4>We Run the Numbers</h4>
+          <p>You get a side-by-side breakdown: what a cash buyer would offer vs. what our strategy nets you. Real numbers, not fluff.</p>
+        </div>
+        <div class="step-card">
+          <img src="https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=600&q=80" alt="You decide">
+          <div class="step-num">03</div>
+          <h4>You Decide. Zero Pressure.</h4>
+          <p>If cash still makes sense after seeing the numbers, we'll get you the best cash offer available. If not, we sell it for more. Your call.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT / TRUST -->
+  <section class="trust" id="about">
+    <div class="container">
+      <div class="trust-layout">
+        <div class="trust-img-wrapper">
+          <img src="youbel.png" alt="Youbel Montesino" class="trust-img">
+          <div class="trust-badge">USMC Veteran</div>
+        </div>
+        <div class="trust-text">
+          <span class="section-tag">Your Team Lead</span>
+          <h2>Youbel Montesino</h2>
+          <p>After serving in the <strong>United States Marine Corps</strong>, I brought that same discipline into real estate. That was 20 years ago.</p>
+          <p>I started the Veteran Home Team because I was tired of watching homeowners get lowballed. Cash offer companies were making millions off people who didn't know they had a better option. <strong>Now they do.</strong></p>
+          <p>I'm not just an agent. I'm a licensed Broker, a licensed Title Agent, and I come from a mortgage background. That means I understand <strong>every side of your transaction</strong> — and I know exactly where to save you money.</p>
+          <div class="cred-grid">
+            <div class="cred">
+              <strong>Licensed Broker</strong>
+              <span>BK3234404</span>
+            </div>
+            <div class="cred">
+              <strong>Title Agent</strong>
+              <span>In-house closing</span>
+            </div>
+            <div class="cred">
+              <strong>Top 1% Nationwide</strong>
+              <span>Proven results</span>
+            </div>
+            <div class="cred">
+              <strong>20+ Years</strong>
+              <span>Florida market expert</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="reviews">
+    <div class="container">
+      <div class="reviews-header">
+        <span class="section-tag">Don't Take My Word for It</span>
+        <h2 class="section-h2">5-Star Reviews. Every Time.</h2>
+      </div>
+      <div class="review-grid">
+        <div class="review-card">
+          <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"Incredibly knowledgeable about the market. Helped us price competitively and handled all the paperwork and negotiations. Made the whole selling process so much easier."</p>
+          <div class="review-author">Verified Client</div>
+          <div class="review-source">Zillow</div>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"Promptly responds to every inquiry. His follow-through made the closing process go smoothly. His knowledge of real estate markets is top-notch."</p>
+          <div class="review-author">Verified Client</div>
+          <div class="review-source">Zillow</div>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"An outstanding realtor. His market knowledge and ability to identify profitable opportunities are unmatched. Walked us through every step of the process."</p>
+          <div class="review-author">Verified Client</div>
+          <div class="review-source">Zillow</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTS BANNER -->
+  <section class="results-banner">
+    <div class="container">
+      <span class="section-tag" style="text-align:center; display:block;">The Scoreboard</span>
+      <h2 class="section-h2" style="text-align:center; margin-bottom: 3rem;">Results Speak. We Don't Have To.</h2>
+      <div class="results-grid">
+        <div class="result-item fade-in">
+          <div class="result-number">$60K+</div>
+          <div class="result-label">Average Additional Net<br>vs. Cash Offers</div>
+        </div>
+        <div class="result-divider"></div>
+        <div class="result-item fade-in">
+          <div class="result-number">14</div>
+          <div class="result-label">Days to Close<br>When You Need Speed</div>
+        </div>
+        <div class="result-divider"></div>
+        <div class="result-item fade-in">
+          <div class="result-number">100%</div>
+          <div class="result-label">Of Clients Would<br>Recommend Us</div>
+        </div>
+        <div class="result-divider"></div>
+        <div class="result-item fade-in">
+          <div class="result-number">$0</div>
+          <div class="result-label">Upfront Cost<br>To Work With Us</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PATTERN INTERRUPT 2 -->
+  <section class="interrupt-2">
+    <h2>Every day you wait, a cash offer company is hoping you don't see this page.</h2>
+    <p>Stop wondering. Get the numbers. Make your decision from a position of knowledge, not urgency.</p>
+    <a href="#contact" class="btn-dark">Get My Free Analysis Now</a>
+  </section>
+
+  <!-- FORM -->
+  <section class="form-section" id="contact">
+    <div class="container">
+      <div class="form-layout">
+        <div class="form-text">
+          <span class="section-tag">Free. No Obligation. No BS.</span>
+          <h2>Find Out What Your Home Is <span class="highlight">Actually</span> Worth.</h2>
+          <p>Drop your info below. We'll run a full analysis and show you exactly what a cash offer nets you vs. what our approach nets you.</p>
+          <p>Then <strong>you</strong> decide. No pressure. No follow-up calls from 15 different agents. Just me and my team.</p>
+          <div class="guarantee">
+            <strong>THE GUARANTEE</strong>
+            <p>If a cash offer truly is your best option after seeing our analysis, we'll tell you — and help you get the best one. We're not here to waste your time. We're here to get you the most money possible.</p>
+          </div>
+        </div>
+        <div class="form-card">
+          <h3>Get Your Free Analysis</h3>
+          <p class="form-sub">We'll reach out within 24 hours with your numbers.</p>
+          <form id="leadForm" onsubmit="handleSubmit(event)">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="John Smith" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567" required>
+            </div>
+            <div class="form-group">
+              <label for="address">Property Address</label>
+              <input type="text" id="address" name="address" placeholder="123 Main St, City, FL 33000" required>
+            </div>
+            <button type="submit" class="form-submit">Show Me The Numbers →</button>
+            <p class="form-note">No spam. No cold calls from strangers. Just Youbel and his team.</p>
+          </form>
+          <div id="thankYou">
+            <div class="ty-icon">&#10003;</div>
+            <h3>Got it!</h3>
+            <p>We'll be in touch within 24 hours with your personalized analysis.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STICKY BOTTOM BAR -->
+  <div class="sticky-bar" id="stickyBar">
+    <p><strong>Free Analysis</strong> — See what your home is really worth</p>
+    <button class="sticky-btn" onclick="openModal()">Get My Numbers</button>
+  </div>
+
+  <!-- MODAL -->
+  <div class="modal-overlay" id="modalOverlay" onclick="closeModalOutside(event)">
+    <div class="modal">
+      <button class="modal-close" onclick="closeModal()">&times;</button>
+      <h3>Get Your Free Analysis</h3>
+      <p class="modal-sub">30 seconds. No obligation. We'll show you the numbers.</p>
+      <form id="modalForm" onsubmit="handleModalSubmit(event)">
+        <div class="form-group">
+          <label for="modalName">Your Name</label>
+          <input type="text" id="modalName" placeholder="John Smith" required>
+        </div>
+        <div class="form-group">
+          <label for="modalPhone">Phone Number</label>
+          <input type="tel" id="modalPhone" placeholder="(555) 123-4567" required>
+        </div>
+        <div class="form-group">
+          <label for="modalAddress">Property Address</label>
+          <input type="text" id="modalAddress" placeholder="123 Main St, City, FL 33000" required>
+        </div>
+        <button type="submit" class="modal-submit">Show Me The Numbers →</button>
+        <p class="form-note">No spam. Just Youbel and his team.</p>
+      </form>
+      <div id="modalThankYou">
+        <div class="ty-icon">&#10003;</div>
+        <h3>Got it!</h3>
+        <p>We'll be in touch within 24 hours with your personalized analysis.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-brand">Veteran Home Team @ LPT Realty</div>
+    <p>Youbel Montesino &middot; Broker Associate &middot; <a href="tel:9546084838">(954) 608-4838</a></p>
+    <p style="margin-top: 1rem; opacity: 0.4;">&copy; 2026 Veteran Home Team. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // Form submit
+    function handleSubmit(e) {
+      e.preventDefault();
+      e.target.style.display = 'none';
+      document.getElementById('thankYou').style.display = 'block';
+    }
+
+    // Mobile menu
+    function toggleMenu() {
+      document.getElementById('mobileMenu').classList.toggle('open');
+      document.querySelector('.hamburger').classList.toggle('active');
+    }
+
+    // Scroll animations
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.15 });
+
+    document.querySelectorAll('.fade-in, .comp-card, .step-card, .review-card, .diff-callout, .trust-layout, .result-item').forEach(el => {
+      el.classList.add('fade-in');
+      observer.observe(el);
+    });
+
+    // Counter animation for results
+    function animateCounter(el, target, suffix = '') {
+      let current = 0;
+      const increment = target / 40;
+      const timer = setInterval(() => {
+        current += increment;
+        if (current >= target) {
+          current = target;
+          clearInterval(timer);
+        }
+        el.textContent = (target === 100 ? Math.round(current) + '%' :
+                         target === 14 ? Math.round(current) :
+                         '$' + Math.round(current) + 'K+');
+        if (target === 0) el.textContent = '$0';
+      }, 30);
+    }
+
+    const counterObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting && !entry.target.dataset.animated) {
+          entry.target.dataset.animated = 'true';
+          const text = entry.target.textContent;
+          if (text.includes('$60')) animateCounter(entry.target, 60, '');
+          else if (text === '14') animateCounter(entry.target, 14, '');
+          else if (text === '100%') animateCounter(entry.target, 100, '');
+        }
+      });
+    }, { threshold: 0.5 });
+
+    document.querySelectorAll('.result-number').forEach(el => counterObserver.observe(el));
+
+    // Sticky bar — shows after scrolling past hero
+    const stickyBar = document.getElementById('stickyBar');
+    const heroSection = document.querySelector('.hero');
+    const formSection = document.getElementById('contact');
+
+    window.addEventListener('scroll', () => {
+      const heroBottom = heroSection.offsetTop + heroSection.offsetHeight;
+      const formTop = formSection.offsetTop - window.innerHeight;
+      const scrollY = window.scrollY;
+
+      if (scrollY > heroBottom && scrollY < formTop) {
+        stickyBar.classList.add('show');
+      } else {
+        stickyBar.classList.remove('show');
+      }
+    });
+
+    // Modal
+    function openModal() {
+      document.getElementById('modalOverlay').classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal() {
+      document.getElementById('modalOverlay').classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    function closeModalOutside(e) {
+      if (e.target === document.getElementById('modalOverlay')) closeModal();
+    }
+
+    function handleModalSubmit(e) {
+      e.preventDefault();
+      e.target.style.display = 'none';
+      document.getElementById('modalThankYou').style.display = 'block';
+      // Hide sticky bar after submission
+      stickyBar.classList.remove('show');
+      stickyBar.style.display = 'none';
+      setTimeout(() => closeModal(), 2500);
+    }
+
+    // Close modal on Escape key
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeModal();
+    });
+
+    // Also make all "Get Free Analysis" / CTA buttons open the modal instead of scrolling
+    document.querySelectorAll('.nav-cta').forEach(el => {
+      el.addEventListener('click', (e) => { e.preventDefault(); openModal(); });
+    });
+  </script>
+
+</body>
+</html>
