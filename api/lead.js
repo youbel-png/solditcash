@@ -3,9 +3,9 @@ export default async function handler(req, res) {
     return res.status(405).json({ error: 'Method not allowed' });
   }
 
-  const { name, phone, address } = req.body;
+  const { name, phone, email, address } = req.body;
 
-  if (!name || !phone || !address) {
+  if (!name || !phone || !email || !address) {
     return res.status(400).json({ error: 'Missing required fields' });
   }
 
@@ -24,9 +24,10 @@ export default async function handler(req, res) {
         firstName: firstName,
         lastName: lastName,
         phone: [{ number: phone, type: 'Mobile' }],
+        email: [{ address: email, type: 'Personal' }],
         source: 'SoldItCash.com',
         tags: ['solditcash', 'cash-vs-more'],
-        notes: `Property address: ${address}\nSource: solditcash.com landing page`,
+        notes: `Property address: ${address}\nSource: solditcash.com landing page\nConsented to call, text, and email.`,
       }),
     });
 
