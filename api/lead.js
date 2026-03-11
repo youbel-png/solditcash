@@ -21,8 +21,8 @@ export default async function handler(req, res) {
         'Content-Type': 'application/json',
       },
       body: JSON.stringify({
-        first_name: firstName,
-        last_name: lastName,
+        firstName: firstName,
+        lastName: lastName,
         phone: [{ number: phone, type: 'Mobile' }],
         source: 'SoldItCash.com',
         tags: ['solditcash', 'cash-vs-more'],
@@ -37,7 +37,7 @@ export default async function handler(req, res) {
     }
 
     const data = await response.json();
-    return res.status(200).json({ success: true, id: data.id });
+    return res.status(200).json({ success: true, id: data.leadId });
   } catch (error) {
     console.error('Lead submission error:', error);
     return res.status(500).json({ error: 'Server error' });
