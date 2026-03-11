@@ -1290,8 +1290,25 @@
 
   <script>
     // Form submit
-    function handleSubmit(e) {
+    async function handleSubmit(e) {
       e.preventDefault();
+      const btn = e.target.querySelector('button[type="submit"]');
+      btn.textContent = 'Submitting...';
+      btn.disabled = true;
+      try {
+        const resp = await fetch('/api/lead', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            name: document.getElementById('name').value,
+            phone: document.getElementById('phone').value,
+            address: document.getElementById('address').value,
+          }),
+        });
+        if (!resp.ok) throw new Error('Submit failed');
+      } catch (err) {
+        console.error(err);
+      }
       e.target.style.display = 'none';
       document.getElementById('thankYou').style.display = 'block';
     }
@@ -1379,11 +1396,27 @@
       if (e.target === document.getElementById('modalOverlay')) closeModal();
     }
 
-    function handleModalSubmit(e) {
+    async function handleModalSubmit(e) {
       e.preventDefault();
+      const btn = e.target.querySelector('button[type="submit"]');
+      btn.textContent = 'Submitting...';
+      btn.disabled = true;
+      try {
+        const resp = await fetch('/api/lead', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            name: document.getElementById('modalName').value,
+            phone: document.getElementById('modalPhone').value,
+            address: document.getElementById('modalAddress').value,
+          }),
+        });
+        if (!resp.ok) throw new Error('Submit failed');
+      } catch (err) {
+        console.error(err);
+      }
       e.target.style.display = 'none';
       document.getElementById('modalThankYou').style.display = 'block';
-      // Hide sticky bar after submission
       stickyBar.classList.remove('show');
       stickyBar.style.display = 'none';
       setTimeout(() => closeModal(), 2500);
